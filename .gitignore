@@ -1,0 +1,66 @@
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Flask/SQLite app data
+instance/
+uploads/
+certificates/
+certificates.db
+backend/certificates.db
+backend/storage/
+*.sqlite
+*.sqlite3
+
+# Node/Vite
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# Logs
+logs/
+*.log
+
+# Generated document/PDF outputs
+*.pdf
+*.docx
+*.zip
+docx_source/
+certificate_docx_source/
+docx-unpacked/
+docx_qa/
+pdf_preview/
+
+# Browser automation profiles and local tools
+chrome-profile*/
+.tools/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
